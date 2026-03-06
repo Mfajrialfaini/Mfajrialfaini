@@ -23,17 +23,15 @@ Saya fokus membangun aplikasi web dan mobile yang responsif, scalable, dan user-
 
 ## 💻 Programming Languages
 
-### 🔹 Pernah Digunakan
+<h3>🔹 Pernah Digunakan</h3>
 <p>
 <img src="https://skillicons.dev/icons?i=html,css,js,php,python,dart,go,mysql,firebase" />
 </p>
 
-### 🔹 Yang Dikuasai
+<h3>🔹 Yang Dikuasai</h3>
 <p>
-<img src="https://skillicons.dev/icons?i=js,php,flutter,laravel,react,mysql,boostrap,codeigniter" />
+<img src="https://skillicons.dev/icons?i=js,php,flutter,laravel,react,mysql,bootstrap,codeigniter" />
 </p>
-
----
 
 ## 🤝 Let's Work Together
 
