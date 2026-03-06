@@ -25,12 +25,12 @@ Saya fokus membangun aplikasi web dan mobile yang responsif, scalable, dan user-
 
 ### 🔹 Pernah Digunakan
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,php,python,dart,go,mysql" />
+<img src="https://skillicons.dev/icons?i=html,css,js,php,python,dart,go,mysql,firebase" />
 </p>
 
 ### 🔹 Yang Dikuasai
 <p>
-<img src="https://skillicons.dev/icons?i=js,php,flutter,laravel,react,mysql" />
+<img src="https://skillicons.dev/icons?i=js,php,flutter,laravel,react,mysql,boostrap,codeigniter" />
 </p>
 
 ---
