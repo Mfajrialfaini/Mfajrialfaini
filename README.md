@@ -40,5 +40,3 @@ Saya terbuka untuk kolaborasi dalam:
 - UI/UX Design
 - Backend API Development
 - Open Source Project
-
-Jika tertarik bekerja sama, silakan hubungi saya melalui media sosial atau email yang tersedia di profil ini.
